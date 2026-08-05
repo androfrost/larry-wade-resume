@@ -1,0 +1,257 @@
+:root {
+    --bg: #0b0c10;
+    --card: #1f2833;
+    --accent: #66fcf1;
+    --accent-soft: #45a29e;
+    --text-main: #c5c6c7;
+    --text-strong: #ffffff;
+    --font-body: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font-body);
+    background: radial-gradient(circle at top, #1f2833 0, #0b0c10 55%, #000000 100%);
+    color: var(--text-main);
+    line-height: 1.6;
+}
+
+a {
+    color: var(--accent);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.page {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 32px 16px 48px;
+}
+
+header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+    margin-bottom: 32px;
+    border-bottom: 1px solid #303841;
+    padding-bottom: 16px;
+}
+
+.name-block h1 {
+    font-size: 2.2rem;
+    color: var(--text-strong);
+    letter-spacing: 0.04em;
+}
+
+.name-block h2 {
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: var(--accent-soft);
+    margin-top: 4px;
+}
+
+.contact {
+    text-align: right;
+    font-size: 0.95rem;
+}
+
+.contact div {
+    margin-bottom: 4px;
+}
+
+main {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1.2fr);
+    gap: 24px;
+}
+
+@media (max-width: 800px) {
+    main {
+    grid-template-columns: 1fr;
+    }
+    .contact {
+    text-align: left;
+    }
+}
+
+section {
+    margin-bottom: 24px;
+}
+
+h3 {
+    font-size: 1.1rem;
+    color: var(--accent);
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    margin-bottom: 8px;
+}
+
+.card {
+    background: rgba(31, 40, 51, 0.9);
+    border-radius: 8px;
+    padding: 14px 16px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.45);
+    border: 1px solid #303841;
+}
+
+.summary-text {
+    font-size: 0.98rem;
+}
+
+.job {
+    margin-bottom: 16px;
+}
+
+.job-header {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 4px;
+}
+
+.job-title {
+    font-weight: 600;
+    color: var(--text-strong);
+}
+
+.job-meta {
+    font-size: 0.9rem;
+    color: var(--accent-soft);
+}
+
+ul {
+    list-style: none;
+    margin-top: 6px;
+}
+
+li {
+    position: relative;
+    padding-left: 18px;
+    margin-bottom: 6px;
+    font-size: 0.95rem;
+}
+
+li::before {
+    content: "•";
+    position: absolute;
+    left: 4px;
+    top: 0;
+    color: var(--accent-soft);
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+    font-size: 0.95rem;
+}
+
+.skills-grid strong {
+    color: var(--text-strong);
+    font-weight: 600;
+}
+
+.pill-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 6px;
+}
+
+.pill {
+    padding: 4px 10px;
+    border-radius: 999px;
+    border: 1px solid #303841;
+    background: rgba(11, 12, 16, 0.7);
+    font-size: 0.8rem;
+    color: var(--text-main);
+    white-space: nowrap;
+}
+
+.edu-item {
+    font-size: 0.95rem;
+}
+
+.footer-note {
+    margin-top: 24px;
+    font-size: 0.8rem;
+    text-align: center;
+    color: #7b8188;
+}
+
+/* Default Theme */
+:root {
+--bg: #31364c;
+--card: #1f2833;
+--accent: #66fcf1;
+--accent-soft: #45a29e;
+--text-main: #c5c6c7;
+--text-strong: #ffffff;
+}
+
+/* Magical Theme */
+:root.magical {
+--bg: #0a0a14;
+--card: #111122;
+--accent: #ffcc00;       /* Magical gold */
+--accent-soft: #ff9900;  /* Warm magic glow  */
+--text-main: #e0e0e0;
+--text-strong: #ffffff;
+}
+
+/* Random Theme */
+:root.random {
+--bg: #000000;              /* Deep space black */
+--card: #1a1a1a;            /* Dark neutral panel */
+--accent: #ff9966;          /* LCARS orange */
+--accent-soft: #cc66ff;     /* LCARS violet */
+--text-main: #f2f2f2;       /* Light neutral text */
+--text-strong: #ffffff;     /* Bright white */
+}
+
+/* Optional LCARS-style embellishments */
+:root.random body {
+background: linear-gradient(180deg, #000000 0%, #0a0a0a 40%, #1a1a1a 100%);
+}
+
+:root.random .card {
+border-radius: 0 40px 0 0;     /* LCARS corner */
+border-left: 10px solid var(--accent);
+}
+
+:root.random h3 {
+color: var(--accent);
+letter-spacing: 0.2em;
+}
+
+:root.random .pill {
+background: rgba(255, 153, 102, 0.2);
+border-color: var(--accent-soft);
+}
+
+/* Theme Switch Button */
+.theme-btn {
+    background: var(--accent);
+    color: var(--bg);
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    margin-bottom: 20px;
+}
+
+.theme-btn:hover {
+    background: var(--accent-soft);
+}
