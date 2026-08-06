@@ -255,3 +255,80 @@ border-color: var(--accent-soft);
 .theme-btn:hover {
     background: var(--accent-soft);
 }
+
+/* ===========================
+   LANDING PAGE STYLES
+   =========================== */
+
+.landing-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.landing-header {
+  margin-bottom: 20px;
+}
+
+.landing-name {
+  font-size: 2.8rem;
+  color: var(--text-strong);
+  letter-spacing: 0.05em;
+}
+
+.landing-title {
+  font-size: 1.3rem;
+  color: var(--accent-soft);
+  margin-top: 6px;
+}
+
+.landing-summary {
+  font-size: 1.1rem;
+  color: var(--text-main);
+  max-width: 700px;
+  margin: 20px auto 30px;
+  line-height: 1.7;
+}
+
+.landing-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+  margin-bottom: 40px;
+}
+
+.landing-btn {
+  padding: 12px 22px;
+  border-radius: 6px;
+  font-size: 1rem;
+  text-decoration: none;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.landing-btn.primary {
+  background: var(--accent);
+  color: var(--bg);
+}
+
+.landing-btn.primary:hover {
+  background: var(--accent-soft);
+}
+
+.landing-btn.secondary {
+  background: transparent;
+  border: 2px solid var(--accent);
+  color: var(--accent);
+}
+
+.landing-btn.secondary:hover {
+  background: var(--accent);
+  color: var(--bg);
+}
+
+.landing-footer {
+  margin-top: 40px;
+  font-size: 0.9rem;
+  color: var(--text-main);
+}

@@ -6,156 +6,37 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
-  <div class="page">
-    <header>
-      <div class="name-block">
-        <h1>Larry C. Wade</h1>
-        <h2>Software Engineer</h2>
-      </div>
-      <div class="contact">
-        <div>Anderson, IN 46013</div>
-        <div><a href="tel:7656151381">765‑615‑1381</a></div>
-        <div><a href="mailto:larrycurtiswade@gmail.com">larrycurtiswade@gmail.com</a></div>
-        <div><a href="https://github.com/androfrost" target="_blank" rel="noopener">github.com/androfrost</a></div>
-      </div>
+  <div class="landing-container">
+
+    <button id="themeSwitcher" class="theme-btn">Switch Theme</button>
+
+    <header class="landing-header">
+      <h1 class="landing-name">Larry C. Wade</h1>
+      <h2 class="landing-title">Software Engineer</h2>
     </header>
 
-    <button id="themeSwitcher" class="theme-btn">Switch to Magical Theme</button>
-    <main>
-      <!-- Left column: summary, experience, projects -->
-      <div>
-        <section>
-          <h3>Professional Summary</h3>
-          <div class="card summary-text">
-            Results‑driven full‑stack Software Engineer with 15+ years of experience building, modernizing, and supporting
-            enterprise applications. Strong expertise in Angular, TypeScript, C#, SQL, and large‑scale data systems.
-            Proven ability to deliver reliable, secure, and scalable solutions through close collaboration with Product,
-            QA, and business stakeholders. Experienced in legacy modernization, system enhancements, and operational
-            support for high‑volume platforms. Passionate about continuous learning, full‑stack development, and
-            leveraging AI coding assistants to increase development velocity without compromising quality or security.
-          </div>
-        </section>
+    <p class="landing-summary">
+      Full‑stack engineer with 15+ years of experience building and modernizing enterprise applications.
+      Skilled in Angular, TypeScript, C#, SQL, and large‑scale data systems. Passionate about creating
+      reliable, secure, and scalable solutions — and always learning something new.
+    </p>
 
-        <section>
-          <h3>Professional Experience</h3>
-          <div class="card">
-            <div class="job">
-              <div class="job-header">
-                <div class="job-title">Software Engineer</div>
-                <div class="job-meta">Boyce Systems / BS&A — Muncie, IN | Current</div>
-              </div>
-              <ul>
-                <li>Lead developer for Indiana’s most widely used municipal billing platform, supporting 300+ cities and towns with high‑reliability financial and customer data systems.</li>
-                <li>Build and enhance full‑stack features using Angular, TypeScript, C#, and SQL, improving performance, usability, and long‑term maintainability across enterprise environments.</li>
-                <li>Modernize legacy components and contribute to architectural direction for new modules, aligning with current engineering best practices.</li>
-                <li>Collaborate with Product Managers, QA, and business partners to define requirements, refine workflows, and deliver secure, scalable solutions.</li>
-                <li>Migrate 20+ clients from competing systems, ensuring seamless onboarding, accurate data conversion, and zero loss of financial records.</li>
-                <li>Diagnose and resolve critical production issues across applications and databases, reducing downtime and improving system stability.</li>
-                <li>Integrate third‑party modules and secure file‑exchange workflows, ensuring compatibility and adherence to business rules.</li>
-                <li>Participate in Agile ceremonies, mentor junior developers, and act as a technical resource for cross‑team initiatives.</li>
-                <li>Leverage AI coding assistants (Microsoft Copilot) to improve development velocity, code quality, and test coverage while maintaining security standards.</li>
-              </ul>
-            </div>
-          </div>
-        </section>
-
-        <section>
-          <h3>Projects</h3>
-          <div class="card">
-            <div class="job">
-              <div class="job-header">
-                <div class="job-title">Event Management System</div>
-              </div>
-              <ul>
-                <li>Designed and implemented a full‑stack application for tracking events and user data using Angular, TypeScript, C#, and MSSQL.</li>
-                <li>Built relational database structures, API integrations, and responsive UI components to support scalable workflows and user‑friendly interactions.</li>
-              </ul>
-            </div>
-
-            <div class="job">
-              <div class="job-header">
-                <div class="job-title">Personal Information Manager</div>
-              </div>
-              <ul>
-                <li>Developed a full‑stack system for managing personal and relational data using Angular, C#, and MSSQL.</li>
-                <li>Implemented secure data storage, custom UI components, and workflow automation to improve usability and organization.</li>
-              </ul>
-            </div>
-          </div>
-        </section>
-      </div>
-
-      <!-- Right column: skills, volunteer, education -->
-      <div>
-        <section>
-          <h3>Core Skills</h3>
-          <div class="card">
-            <div class="skills-grid">
-              <div>
-                <strong>Frontend:</strong> JavaScript, TypeScript, Angular, React, HTML, CSS
-              </div>
-              <div>
-                <strong>Backend:</strong> C#, ASP.NET, Node.js, Java
-              </div>
-              <div>
-                <strong>Databases:</strong> SQL, MSSQL, SSIS, relational schema design
-              </div>
-              <div>
-                <strong>Tools:</strong> Azure DevOps, Git, GitHub, GitKraken, Visual Studio, VS Code, Microsoft Copilot
-              </div>
-              <div>
-                <strong>Strengths:</strong> Enterprise systems, modernization, accessibility awareness, debugging, cross‑functional collaboration, secure data workflows
-              </div>
-            </div>
-
-            <div class="pill-row">
-              <span class="pill">Full‑stack development</span>
-              <span class="pill">Agile / Scrum</span>
-              <span class="pill">Legacy modernization</span>
-              <span class="pill">AI‑assisted coding</span>
-            </div>
-          </div>
-        </section>
-
-        <section>
-          <h3>Volunteer Experience</h3>
-          <div class="card">
-            <div class="job">
-              <div class="job-header">
-                <div class="job-title">Volunteer Web Maintainer</div>
-                <div class="job-meta">Ambassadors for God’s Creatures | 2023–Present</div>
-              </div>
-              <ul>
-                <li>Maintain and update the organization’s Squarespace website, ensuring accurate content, improved navigation, and consistent branding for public outreach.</li>
-                <li>Collaborate with non‑technical stakeholders to publish updates, refine layouts, and support digital communication needs.</li>
-                <li>Assist with basic site configuration, media organization, and workflow improvements to enhance usability and visitor engagement.</li>
-              </ul>
-            </div>
-          </div>
-        </section>
-
-        <section>
-          <h3>Education</h3>
-          <div class="card edu-item">
-            <strong>Ball State University</strong><br>
-            Bachelor of Science, Computer Science (Software)<br>
-            Minor in Interactive Communication
-          </div>
-        </section>
-      </div>
-    </main>
-
-    <div class="footer-note">
-      © <span id="year"></span> Larry C. Wade · Built as a digital version of my resume.
+    <div class="landing-buttons">
+      <a href="resume.html" class="landing-btn primary">View My Resume</a>
+      <a href="https://github.com/androfrost" target="_blank" class="landing-btn secondary">GitHub Profile</a>
+      <a href="mailto:larrycurtiswade@gmail.com" class="landing-btn secondary">Contact Me</a>
     </div>
+
+    <footer class="landing-footer">
+      © <span id="year"></span> Larry C. Wade — Powered by curiosity and clean code.
+    </footer>
   </div>
 
+  <script src="theme-switcher.js"></script>
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();
   </script>
-
-  <script src="theme-switcher.js"></script>
-
 </body>
 </html>
