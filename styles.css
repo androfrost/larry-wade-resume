@@ -209,8 +209,8 @@ li::before {
 --text-strong: #ffffff;
 }
 
-/* Random Theme */
-:root.random {
+/* LCARS Theme */
+:root.lcars {
 --bg: #000000;              /* Deep space black */
 --card: #1a1a1a;            /* Dark neutral panel */
 --accent: #ff9966;          /* LCARS orange */
@@ -220,23 +220,23 @@ li::before {
 }
 
 /* Optional LCARS-style embellishments */
-:root.random body {
-background: linear-gradient(180deg, #000000 0%, #0a0a0a 40%, #1a1a1a 100%);
+:root.lcars body {
+    background: linear-gradient(180deg, #000000 0%, #0a0a0a 40%, #1a1a1a 100%);
 }
 
-:root.random .card {
-border-radius: 0 40px 0 0;     /* LCARS corner */
-border-left: 10px solid var(--accent);
+:root.lcars .card {
+    border-radius: 0 40px 0 0;     /* LCARS corner */
+    border-left: 10px solid var(--accent);
 }
 
-:root.random h3 {
-color: var(--accent);
-letter-spacing: 0.2em;
+:root.lcars h3 {
+    color: var(--accent);
+    letter-spacing: 0.2em;
 }
 
-:root.random .pill {
-background: rgba(255, 153, 102, 0.2);
-border-color: var(--accent-soft);
+:root.lcars .pill {
+    background: rgba(255, 153, 102, 0.2);
+    border-color: var(--accent-soft);
 }
 
 /* Theme Switch Button */
@@ -330,5 +330,90 @@ border-color: var(--accent-soft);
 .landing-footer {
   margin-top: 40px;
   font-size: 0.9rem;
+  color: var(--text-main);
+}
+
+/* ===========================
+   TOP NAVIGATION BAR
+   =========================== */
+
+.top-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--card);
+  padding: 12px 20px;
+  border-bottom: 2px solid var(--accent);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.nav-left .nav-name {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: var(--accent);
+  letter-spacing: 0.05em;
+}
+
+.nav-right {
+  display: flex;
+  gap: 10px;
+}
+
+.nav-btn {
+  background: transparent;
+  border: 2px solid var(--accent);
+  color: var(--accent);
+  padding: 6px 14px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.nav-btn:hover {
+  background: var(--accent);
+  color: var(--bg);
+}
+
+/* Make nav responsive */
+@media (max-width: 700px) {
+  .top-nav {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .nav-right {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+}
+
+
+/* ===========================
+   DROPDOWN THEME SELECTOR
+   =========================== */
+
+.nav-select {
+  background: transparent;
+  border: 2px solid var(--accent);
+  color: var(--accent);
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.nav-select:hover {
+  background: var(--accent);
+  color: var(--bg);
+}
+
+.nav-select option {
+  background: var(--card);
   color: var(--text-main);
 }

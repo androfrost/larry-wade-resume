@@ -7,6 +7,24 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <nav class="top-nav">
+    <div class="nav-left">
+      <span class="nav-name"><a href="index.html" class="btn">Larry C. Wade</a></span>
+    </div>
+
+    <div class="nav-right">
+      <a href="resume.pdf" class="nav-btn" download>Download PDF</a>
+      <a href="resume.html" class="nav-btn">Resume</a>
+      <a href="https://github.com/androfrost" target="_blank" class="nav-btn">GitHub</a>
+      <a href="mailto:larrycurtiswade@gmail.com" class="nav-btn">Contact</a>
+      <select id="themeSelector" class="nav-select">
+        <option value="default">Default Theme</option>
+        <option value="magical">Magical Theme</option>
+        <option value="lcars">LCARS Theme</option>
+      </select>
+    </div>
+  </nav>
+
   <div class="page">
     <header>
       <div class="name-block">
@@ -21,7 +39,6 @@
       </div>
     </header>
 
-    <button id="themeSwitcher" class="theme-btn">Switch to Magical Theme</button>
     <main>
       <!-- Left column: summary, experience, projects -->
       <div>
@@ -93,7 +110,7 @@
           <div class="card">
             <div class="skills-grid">
               <div>
-                <strong>Frontend:</strong> JavaScript, TypeScript, Angular, React, HTML, CSS
+                <strong>Frontend:</strong> JavaScript, TypeScript, Angular, HTML, CSS
               </div>
               <div>
                 <strong>Backend:</strong> C#, ASP.NET, Node.js, Java

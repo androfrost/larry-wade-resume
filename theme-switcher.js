@@ -1,24 +1,38 @@
-const btn = document.getElementById('themeSwitcher');
 const root = document.documentElement;
+const themeKey = 'currentTheme';
 
-let currentTheme = 'default';
+window.currentTheme = localStorage.getItem(themeKey) || 'default';
 
-btn.addEventListener('click', () => {
-  if (currentTheme === 'default') {
-    root.classList.remove('random');
+function applyTheme(theme) {
+  root.classList.remove('magical', 'lcars', 'default');
+
+  if (theme === 'magical') {
     root.classList.add('magical');
-    currentTheme = 'magical';
-    btn.textContent = "Switch to Random Theme";
-
-  } else if (currentTheme === 'magical') {
-    root.classList.remove('magical');
-    root.classList.add('random');
-    currentTheme = 'random';
-    btn.textContent = "Switch to Default Theme";
-
+  } else if (theme === 'lcars') {
+    root.classList.add('lcars');
   } else {
-    root.classList.remove('random');
-    currentTheme = 'default';
-    btn.textContent = "Switch to Magical Theme";
+    root.classList.add('default');
+    theme = 'default';
   }
-});
+
+  window.currentTheme = theme;
+  localStorage.setItem(themeKey, theme);
+}
+
+function updateThemeSelector() {
+  const selector = document.getElementById('themeSelector');
+  if (!selector) return;
+
+  selector.value = window.currentTheme;
+  selector.addEventListener('change', () => {
+    applyTheme(selector.value);
+  });
+}
+
+function initTheme() {
+  applyTheme(window.currentTheme);
+  updateThemeSelector();
+}
+
+document.addEventListener('DOMContentLoaded', initTheme);
+document.addEventListener('navbar-loaded', initTheme);
