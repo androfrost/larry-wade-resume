@@ -4,6 +4,10 @@
   <meta charset="UTF-8">
   <title>Larry C. Wade – Software Engineer</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>
+    const theme = localStorage.getItem('currentTheme') || 'default';
+    document.documentElement.classList.add(theme);
+  </script>
   <link rel="stylesheet" href="styles.css">
 </head>
 
@@ -36,6 +40,7 @@
 
     <div class="landing-buttons">
       <a href="resume.html" class="landing-btn primary">View My Resume</a>
+      <a href="resume.pdf" target="_blank" rel="noopener" class="landing-btn secondary">Source PDF</a>
       <a href="https://github.com/androfrost" target="_blank" class="landing-btn secondary">GitHub Profile</a>
       <a href="mailto:larrycurtiswade@gmail.com" class="landing-btn secondary">Contact Me</a>
     </div>

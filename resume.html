@@ -4,6 +4,10 @@
   <meta charset="UTF-8">
   <title>Larry C. Wade – Software Engineer</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>
+    const theme = localStorage.getItem('currentTheme') || 'default';
+    document.documentElement.classList.add(theme);
+  </script>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -14,6 +18,8 @@
 
     <div class="nav-right">
       <a href="resume.pdf" class="nav-btn" download>Download PDF</a>
+      <!-- <a href="resume.pdf" target="_blank" rel="noopener" class="nav-btn">Source PDF</a> -->
+      <!-- <a href="compare-resume.html" class="nav-btn">Compare PDF</a> -->
       <a href="resume.html" class="nav-btn">Resume</a>
       <a href="https://github.com/androfrost" target="_blank" class="nav-btn">GitHub</a>
       <a href="mailto:larrycurtiswade@gmail.com" class="nav-btn">Contact</a>
@@ -71,7 +77,7 @@
                 <li>Diagnose and resolve critical production issues across applications and databases, reducing downtime and improving system stability.</li>
                 <li>Integrate third‑party modules and secure file‑exchange workflows, ensuring compatibility and adherence to business rules.</li>
                 <li>Participate in Agile ceremonies, mentor junior developers, and act as a technical resource for cross‑team initiatives.</li>
-                <li>Leverage AI coding assistants (Microsoft Copilot) to improve development velocity, code quality, and test coverage while maintaining security standards.</li>
+                <li>Leverage AI coding assistants (Microsoft Copilot, Claude) to improve development velocity, code quality, and test coverage while maintaining security standards.</li>
               </ul>
             </div>
           </div>
@@ -119,7 +125,7 @@
                 <strong>Databases:</strong> SQL, MSSQL, SSIS, relational schema design
               </div>
               <div>
-                <strong>Tools:</strong> Azure DevOps, Git, GitHub, GitKraken, Visual Studio, VS Code, Microsoft Copilot
+                <strong>Tools:</strong> Azure DevOps, Git, GitHub, GitKraken, Visual Studio, VS Code, Microsoft Copilot, Claude
               </div>
               <div>
                 <strong>Strengths:</strong> Enterprise systems, modernization, accessibility awareness, debugging, cross‑functional collaboration, secure data workflows
